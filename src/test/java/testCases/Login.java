@@ -15,15 +15,15 @@ public class Login extends DriverSetup {
     public LoginPage loginpage;
     public ProductListingPage productlistingpage;
 
-    @Test(priority = 1,dataProviderClass = DataProviders.class,dataProvider ="LoginData")
-    public void loginUser(String username,String password,Boolean status)
+    @Test(priority = 1,dataProviderClass = DataProviders.class,dataProvider ="Logindata")
+    public void loginUser(String username,String password,String status)
     {
 
         loginpage=new LoginPage(getDriver());
         productlistingpage=new ProductListingPage(getDriver(),wait);
         loginpage.login(username,password);
 
-        if (status) {
+        if (status.equals("valid")) {
 
             softassert.assertTrue(
                     getDriver().getCurrentUrl().contains("inventory.html"),
