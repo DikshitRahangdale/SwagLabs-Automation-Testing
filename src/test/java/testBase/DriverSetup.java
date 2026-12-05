@@ -67,6 +67,7 @@ public class DriverSetup {
     public void tearDown() {
 
             softassert.assertAll();
+        DriverManager.getDriver().close();
             DriverManager.getDriver().quit();
           DriverManager.unload();
 
