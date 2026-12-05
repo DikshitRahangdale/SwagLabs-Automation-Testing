@@ -20,7 +20,7 @@ This project automates the Login, Shopping Cart, and Checkout functionalities of
 ## Automated Test Scenarios
 
 ### 1. Login
-- Verify successful login with valid credentials.
+- Verify successful login with valid credentials
 - Verify login failure with invalid credentials.
 - Verify login failure with locked-out user credentials.
 
